@@ -2,7 +2,7 @@
 
 Landing page with download links for SiteTransfer, BetterSync and BetterCleaner, served at https://cingo-apps.pages.dev/ (Cloudflare Pages project `cingo-apps`).
 
-The Download buttons link to each app's own hosted file, so after a new release update that app's link and version text in `site/index.html`.
+The installers are hosted here in `site/downloads/` (Cloudflare Pages caps each file at 25 MiB). After a new release, replace that app's file there and update its link and version text in `site/index.html`.
 
 Deploy after editing `site/`:
 
