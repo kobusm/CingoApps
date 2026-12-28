@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BetterOrca: Support</title>
+<meta name="description" content="Install and get help with BetterOrca, an unofficial Mac build of OrcaSlicer with fine layers.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<h1>BetterOrca</h1>
+<p class="lede">Support for version 1.0, for Apple silicon Macs with macOS 12 or later.</p>
+<p>BetterOrca is an unofficial, experimental Mac build of OrcaSlicer with fine layers. It is not made or supported by the OrcaSlicer team or by the author of fine layers, so please don't report its problems to them.</p>
+<p><a class="button" href="https://github.com/kobusm/BetterOrca/releases/download/v1.0/BetterOrca-1.0-macOS-arm64.dmg">Download BetterOrca 1.0</a></p>
+
+<h2 id="install">Install</h2>
+<ol>
+<li>Open the DMG and drag BetterOrca to Applications.</li>
+<li>Open BetterOrca. macOS blocks it, because this version is not notarized by Apple.</li>
+<li>If you trust it, go to <strong>System Settings &gt; Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.</li>
+</ol>
+<p>It does not replace a normal OrcaSlicer and keeps its own settings. It does not update itself, so check this page for new versions.</p>
+
+<h2>Use fine layers</h2>
+<p>Select a model, open the <strong>Fine layers</strong> tool in the toolbar and click <strong>Apply suggestion</strong>, then slice. The <a href="https://github.com/kobusm/BetterOrca#use-fine-layers">full guide</a> has pictures and tips. Start with a small print and check the preview first.</p>
+
+<h2>Bambu's network plug-in refused the print job</h2>
+<p>Bambu's plug-in can refuse jobs from this app with error -26. You can export the plate sliced file and print it from Bambu Studio without slicing again, or copy it to the printer's storage. You can also turn on LAN mode and Developer mode on the printer. That turns off cloud printing and the printer's authorization check, so use it only on a network you trust.</p>
+
+<h2>Remove it</h2>
+<p>Delete the app and the folder <code>~/Library/Application Support/BetterOrca</code>.</p>
+
+<h2>Source and license</h2>
+<p>BetterOrca is licensed under the GNU AGPL v3. The <a href="https://github.com/kobusm/BetterOrca/tree/v1.0">source code of version 1.0</a> is on GitHub. It is based on <a href="https://github.com/OrcaSlicer/OrcaSlicer">OrcaSlicer</a>, with fine layers by <a href="https://github.com/I-changed-a-thing/OrcaSlicer">I-changed-a-thing</a>.</p>
+
+<footer>Questions? Email <a href="mailto:kobus@marneweck.com">kobus@marneweck.com</a>. <a href="/">All Cingo Apps</a></footer>
+</main>
+</body>
+</html>
