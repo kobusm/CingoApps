@@ -10,9 +10,9 @@
 <body>
 <main>
 <h1>BetterOrca</h1>
-<p class="lede">Support for version 1.0, for Apple silicon Macs with macOS 12 or later.</p>
+<p class="lede">Support for version 1.1, for Apple silicon Macs with macOS 12 or later.</p>
 <p>BetterOrca is an unofficial, experimental Mac build of OrcaSlicer with fine layers. It is not made or supported by the OrcaSlicer team or by the author of fine layers, so please don't report its problems to them.</p>
-<p><a class="button" href="https://github.com/kobusm/BetterOrca/releases/download/v1.0/BetterOrca-1.0-macOS-arm64.dmg">Download BetterOrca 1.0</a></p>
+<p><a class="button" href="https://github.com/kobusm/BetterOrca/releases/download/v1.1/BetterOrca-1.1-macOS-arm64.dmg">Download BetterOrca 1.1</a></p>
 
 <h2 id="install">Install</h2>
 <ol>
@@ -25,13 +25,16 @@
 <p>Select a model, open the <strong>Fine layers</strong> tool in the toolbar and click <strong>Apply suggestion</strong>, then slice. The <a href="https://github.com/kobusm/BetterOrca#use-fine-layers">full guide</a> has pictures and tips. Start with a small print and check the preview first.</p>
 
 <h2>Bambu's network plug-in refused the print job</h2>
-<p>Bambu's plug-in can refuse jobs from this app with error -26. You can export the plate sliced file and print it from Bambu Studio without slicing again, or copy it to the printer's storage. You can also turn on LAN mode and Developer mode on the printer. That turns off cloud printing and the printer's authorization check, so use it only on a network you trust.</p>
+<p>Bambu's plug-in can refuse jobs from this app with error -26. You can export the plate sliced file and print it from Bambu Studio without slicing again, or copy it to the printer's storage. You can also print over LAN. That needs LAN Only mode and Developer mode on the printer, and the network plug-in version marked (legacy) in Preferences &gt; Online. It turns off cloud printing and the printer's authorization check, so use it only on a network you trust.</p>
+
+<h2>Connect to a Bambu printer on your network</h2>
+<p>In the window for connecting with an IP and access code, the search button next to the IP field looks for printers on your network. If it finds nothing, check that BetterOrca is allowed in System Settings &gt; Privacy &amp; Security &gt; Local Network. The window remembers your printer's details. You can add a VPN address, which the app uses when the printer does not answer at its local one.</p>
 
 <h2>Remove it</h2>
 <p>Delete the app and the folder <code>~/Library/Application Support/BetterOrca</code>.</p>
 
 <h2>Source and license</h2>
-<p>BetterOrca is licensed under the GNU AGPL v3. The <a href="https://github.com/kobusm/BetterOrca/tree/v1.0">source code of version 1.0</a> is on GitHub. It is based on <a href="https://github.com/OrcaSlicer/OrcaSlicer">OrcaSlicer</a>, with fine layers by <a href="https://github.com/I-changed-a-thing/OrcaSlicer">I-changed-a-thing</a>.</p>
+<p>BetterOrca is licensed under the GNU AGPL v3. The <a href="https://github.com/kobusm/BetterOrca/tree/v1.1">source code of version 1.1</a> is on GitHub. It is based on <a href="https://github.com/OrcaSlicer/OrcaSlicer">OrcaSlicer</a>, with fine layers by <a href="https://github.com/I-changed-a-thing/OrcaSlicer">I-changed-a-thing</a>.</p>
 
 <footer>Questions? Email <a href="mailto:kobus@marneweck.com">kobus@marneweck.com</a>. <a href="/">All Cingo Apps</a></footer>
 </main>
